@@ -1,0 +1,11 @@
+# Derlenmiş dosyalar (Binary)
+*.exe
+*.o
+*.out
+*.bin
+
+
+# IDE ve Sistem dosyaları (Opsiyonel ama önerilir)
+.vscode/
+.visualstudio/
+.DS_Store
