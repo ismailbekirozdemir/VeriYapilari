@@ -2,7 +2,7 @@
 
 int main(){
     Tree* agac = NULL;
-    yaz(agac);
+    inOrder(agac);
     if(ara(agac, 50)){
         printf("bulundu 50");
     }
@@ -19,5 +19,8 @@ int main(){
         printf("bulundu 100");
     }
     printf("MAX:%d MIN:%d\n", max(agac), min(agac));
+
+    printf("\n\n\n");
+    inOrder(agac);  
     return 0;
 }
