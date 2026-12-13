@@ -1,11 +1,14 @@
-# Derlenmiş dosyalar (Binary)
+# Compiled Binaries & Object Files
 *.exe
 *.o
+*.obj
 *.out
 *.bin
+*.pdb
+*.ilk
+Stack/stackArr/stackArr
 
-
-# IDE ve Sistem dosyaları (Opsiyonel ama önerilir)
+# IDEs & OS
 .vscode/
 .visualstudio/
 .DS_Store
