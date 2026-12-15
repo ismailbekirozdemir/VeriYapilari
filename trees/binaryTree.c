@@ -125,7 +125,7 @@ Tree* delete(Tree* root, int data){
         else{
             int sagMin = min(root->right);
             root->data = sagMin;
-            root->right = sil(root->right, sagMin);
+            root->right = delete(root->right, sagMin);
         }
     }
     return root;
